@@ -1,0 +1,40 @@
+{
+  "name": "LendingClub Credit Risk Dark",
+  "dataColors": [
+    "#2E7D32",
+    "#F9A825",
+    "#FB8C00",
+    "#C62828",
+    "#8E0000",
+    "#64B5F6",
+    "#B0BEC5"
+  ],
+  "background": "#071525",
+  "foreground": "#F5F7FA",
+  "tableAccent": "#F9A825",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F5F7FA"
+              }
+            },
+            "fontFace": "Segoe UI Semibold"
+          }
+        ],
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#DCE3EA"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

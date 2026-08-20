@@ -1,0 +1,11 @@
+data/*.csv
+data/**/*.csv
+data/*.gz
+data/**/*.gz
+data/*/
+!data/.gitkeep
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.DS_Store

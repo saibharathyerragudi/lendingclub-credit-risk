@@ -1,0 +1,4 @@
+verification_status,total_loans,default_rate,avg_loan_amnt
+Verified,625065,0.170393,17339.24551846608
+Source Verified,880538,0.134346,15388.956126822466
+Not Verified,739531,0.088248,12680.779642773596
